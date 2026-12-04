@@ -262,7 +262,7 @@ The HUNT Study have close collaborations with patients, patient associations, ad
 
 **6. Ethics**
 
-All participants have given written, informed consent to data storage, linkage to registries and research. The study does not give reason to any ethical concern; participants and researchers share the wish for new knowledge. REK approval was given, project no. 96306. The project period is extended to 31.12.2030. The new analyses use data already collected in HUNT4 and linkage to central health registries covered by the HUNT consent; no new contact with participants is required for aim 3. Data are handled de-identified in HUNT databank and NTNU’s secure environment, and the linkage key is kept by Statistics Norway.
+All participants have given written, informed consent to data storage, linkage to registries and research. The study does not give reason to any ethical concern; participants and researchers share the wish for new knowledge. REK approval was given, project no. 96306. The extension of the project period to 31.12.2030 was approved by REK on 01.12.2026. The new analyses use data already collected in HUNT4 and linkage to central health registries covered by the HUNT consent; no new contact with participants is required for aim 3. Data are handled de-identified in HUNT databank and NTNU’s secure environment, and the linkage key is kept by Statistics Norway.
 
 **7. References**
 

@@ -24,7 +24,7 @@ shared/                 Code shared across projects (e.g. Stata programs)
 
 | Project | REK | Period | Status |
 | --- | --- | --- | --- |
-| [Lung function trajectories from adolescence to adulthood – the HUNT Lung Study](projects/hunt-lung-trajectories-rek96306/) | 96306 | 2020–2030 (extension applied for) | Ongoing |
+| [Lung function trajectories from adolescence to adulthood – the HUNT Lung Study](projects/hunt-lung-trajectories-rek96306/) | 96306 | 02.03.2020 – 31.12.2030 | Ongoing (extension approved 01.12.2026) |
 | [Circulating inflammatory protein networks and the development of COPD](projects/inflammatory-proteins-copd-rek1022757/) | 1022757 | 01.07.2026 – 31.12.2029 | Approved with conditions |
 | [Anosmia and peripheral eosinophilia as early biomarkers of incident asthma and CRSwNP](projects/anosmia-eosinophilia-asthma-crswnp-rek999556/) | 999556 | 01.05.2026 – 01.05.2029 | Approved with conditions |
 | [Dietary patterns and longitudinal lung function](projects/dietary-patterns-lung-function-rek825816/) | 825816 | 01.11.2024 – 31.12.2026 | Approved with conditions |
