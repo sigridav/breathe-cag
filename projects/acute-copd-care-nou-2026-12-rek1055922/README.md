@@ -14,7 +14,9 @@ Uses existing COPD health data to illustrate the consequences of the Health Refo
 - `rek/` – ethics documentation (add REK number above when available)
 - `analysis-plans/` – analysis plans, committed before the analyses start
 - `scripts/` – analysis code
+- `visualisation/` – interactive calculator "Kols i nærhelsetjenesten" (aggregated numbers only), see [visualisation/README.md](visualisation/README.md)
 
 ## Change log
 
 - 2026-11: Folder created.
+- 2026-12: Interactive calculator added (`visualisation/index.html`).
